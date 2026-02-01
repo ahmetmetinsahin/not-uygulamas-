@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Storage Örneği - Not Defteri</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Not Defterim</h1>
+        
+        <div class="form-grup">
+            <label for="notInput">Notunuz:</label>
+            <textarea id="notInput" rows="5" placeholder="Notunuzu buraya yazın..."></textarea>
+        </div>
+
+        <div class="butonlar">
+            <button id="kaydetBtn" class="btn btn-kaydet">Not Ekle</button>
+            <button id="silBtn" class="btn btn-sil">Hepsini Sil</button>
+        </div>
+
+        <div id="mesaj" class="mesaj"></div>
+
+        <div class="notlar-bolumu">
+            <h2>Notlarım</h2>
+            <div id="notlarListesi" class="notlar-listesi">
+                <!-- Notlar buraya eklenecek -->
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
